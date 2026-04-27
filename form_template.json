@@ -1,0 +1,112 @@
+{
+  "form_id": "F001",
+  "form_name": "法人開戶申請書_MVP",
+  "description": "LangGraph MVP 用於測試文件檢索、欄位抽取、規則驗證、信心分數與人工覆核。",
+  "fields": [
+    {
+      "field_id": "company_name",
+      "label": "公司名稱",
+      "required": true,
+      "source_priority": [
+        "公司登記表"
+      ],
+      "auto_fill_threshold": 0.95,
+      "high_risk": false
+    },
+    {
+      "field_id": "tax_id",
+      "label": "統一編號",
+      "required": true,
+      "source_priority": [
+        "公司登記表"
+      ],
+      "auto_fill_threshold": 0.98,
+      "high_risk": false,
+      "validation": "taiwan_tax_id_8_digits"
+    },
+    {
+      "field_id": "registered_address",
+      "label": "登記地址",
+      "required": true,
+      "source_priority": [
+        "公司登記表"
+      ],
+      "auto_fill_threshold": 0.9,
+      "high_risk": false
+    },
+    {
+      "field_id": "representative",
+      "label": "負責人",
+      "required": true,
+      "source_priority": [
+        "公司登記表"
+      ],
+      "auto_fill_threshold": 0.9,
+      "high_risk": false
+    },
+    {
+      "field_id": "capital_amount",
+      "label": "資本額",
+      "required": false,
+      "source_priority": [
+        "公司登記表"
+      ],
+      "auto_fill_threshold": 0.85,
+      "high_risk": false
+    },
+    {
+      "field_id": "ubo_name",
+      "label": "實質受益人",
+      "required": true,
+      "source_priority": [
+        "UBO聲明書",
+        "股東名冊"
+      ],
+      "auto_fill_threshold": 0.95,
+      "high_risk": true
+    },
+    {
+      "field_id": "ubo_shareholding",
+      "label": "UBO持股比例",
+      "required": true,
+      "source_priority": [
+        "UBO聲明書",
+        "股東名冊"
+      ],
+      "auto_fill_threshold": 0.95,
+      "high_risk": true,
+      "validation": "percentage_0_to_100"
+    },
+    {
+      "field_id": "authorized_person",
+      "label": "授權交易人",
+      "required": true,
+      "source_priority": [
+        "授權書"
+      ],
+      "auto_fill_threshold": 0.97,
+      "high_risk": true
+    },
+    {
+      "field_id": "authorization_scope",
+      "label": "授權範圍",
+      "required": true,
+      "source_priority": [
+        "授權書"
+      ],
+      "auto_fill_threshold": 0.97,
+      "high_risk": true
+    },
+    {
+      "field_id": "authorization_valid_until",
+      "label": "授權有效期限",
+      "required": true,
+      "source_priority": [
+        "授權書"
+      ],
+      "auto_fill_threshold": 0.97,
+      "high_risk": true,
+      "validation": "date_not_expired"
+    }
+  ]
+}

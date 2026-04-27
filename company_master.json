@@ -1,0 +1,52 @@
+[
+  {
+    "company_id": "C001",
+    "tax_id": "24567891",
+    "company_name": "星河精密股份有限公司",
+    "customer_id": "ARM-2026-001",
+    "status": "active",
+    "relationship_manager": "林怡君",
+    "industry": "電子零組件製造",
+    "case_note": "文件完整，適合測試自動預填。"
+  },
+  {
+    "company_id": "C002",
+    "tax_id": "83451207",
+    "company_name": "宏遠綠能有限公司",
+    "customer_id": "ARM-2026-002",
+    "status": "active",
+    "relationship_manager": "陳柏宇",
+    "industry": "再生能源",
+    "case_note": "UBO文件缺漏，適合測試缺件提醒。"
+  },
+  {
+    "company_id": "C003",
+    "tax_id": "50987632",
+    "company_name": "海盛物流股份有限公司",
+    "customer_id": "ARM-2026-003",
+    "status": "active",
+    "relationship_manager": "張雅婷",
+    "industry": "物流倉儲",
+    "case_note": "股東名冊與UBO聲明持股比例不一致，適合測試衝突偵測。"
+  },
+  {
+    "company_id": "C004",
+    "tax_id": "12673458",
+    "company_name": "鼎曜生醫股份有限公司",
+    "customer_id": "ARM-2026-004",
+    "status": "active",
+    "relationship_manager": "王俊傑",
+    "industry": "生技醫療",
+    "case_note": "授權書過期，適合測試有效日與版本控管。"
+  },
+  {
+    "company_id": "C005",
+    "tax_id": "67231984",
+    "company_name": "晨安食品有限公司",
+    "customer_id": "ARM-2026-005",
+    "status": "active",
+    "relationship_manager": "黃詩涵",
+    "industry": "食品製造",
+    "case_note": "掃描品質差，部分欄位信心低，適合測試人工覆核。"
+  }
+]
